@@ -43,3 +43,7 @@ jekyll_analytics:
     id: UA-89604247-2
 
 css_dir: assets/css
+
+postcss:
+  # Tailwind scans templates for class names, so its output can change even when the CSS source doesn't.
+  cache: false

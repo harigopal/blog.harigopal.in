@@ -4,13 +4,9 @@
   "description": "This is the source of [blog.harigopal.in](https://blog.harigopal.in). The blog, hosted by Github, is built and pushed to [another repository](https://github.com/harigopal/harigopal.github.io) here.",
   "main": "src/index.js",
   "devDependencies": {
-    "autoprefixer": "^10.2.6",
-    "postcss": "^8.5.26",
-    "postcss-scss": "^4.0.0",
-    "tailwindcss": "^2.2.4"
-  },
-  "scripts": {
-    "tailwind:build": "tailwind build src/tailwind.css -o _sass/_tailwind.scss"
+    "@tailwindcss/postcss": "^4.3.5",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5"
   },
   "repository": {
     "type": "git",

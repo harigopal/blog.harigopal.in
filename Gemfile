@@ -11,3 +11,6 @@ group :jekyll_plugins do
 end
 
 gem "webrick", "~> 1.8"
+
+# Needed by Liquid 4, but no longer part of Ruby's default gems.
+gem "bigdecimal"

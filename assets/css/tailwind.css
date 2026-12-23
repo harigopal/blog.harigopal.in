@@ -1,0 +1,11 @@
+---
+---
+@import "tailwindcss" source(none);
+
+@source "../../_includes";
+@source "../../_layouts";
+
+@theme {
+  --font-sans: "Nunito Sans", sans-serif;
+  --font-serif: Lora, serif;
+}
